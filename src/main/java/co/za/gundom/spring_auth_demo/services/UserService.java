@@ -12,7 +12,7 @@ public class UserService {
     private final UserRepository userRepository;
 
 
-    public User updateUserDetails(Long id, UpdateUserRequest request) {
+    public User updateUserDetails(String id, UpdateUserRequest request) {
 
         User user = userRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("User not found"));
@@ -23,7 +23,7 @@ public class UserService {
         return userRepository.save(user);
     }
 
-    public void deleteUser(Long id) {
+    public void deleteUser(String id) {
 
         if(!userRepository.existsById(id)) {
             throw new RuntimeException("User not found");

@@ -6,7 +6,7 @@ import lombok.Data;
 @Data
 @AllArgsConstructor
 public class LoginResponse {
-    private Long  id;
+    private String  id;
     private String firstName;
     private String surname;
     private String email;

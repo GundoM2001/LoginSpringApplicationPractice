@@ -14,12 +14,12 @@ public class UserController {
     private final UserService userService;
 
     @PutMapping("/update/{id}")
-    public User update(@PathVariable Long id, @RequestBody UpdateUserRequest request) {
+    public User update(@PathVariable String id, @RequestBody UpdateUserRequest request) {
         return userService.updateUserDetails(id, request);
     }
 
     @DeleteMapping("/delete/{id}")
-    public void delete(@PathVariable Long id) {
+    public void delete(@PathVariable String id) {
         userService.deleteUser(id);
     }
 
