@@ -12,6 +12,7 @@ import org.springframework.stereotype.Service;
 @RequiredArgsConstructor
 public class AuthService {
     public final AuthRepository authRepository;
+    public final JwtService jwtService;
 
     public User register(RegisterRequest request) {
         User user = User.builder()
@@ -32,7 +33,9 @@ public class AuthService {
             throw new RuntimeException("Invalid email or password");
         }
 
-        return new LoginResponse(user.getId(), user.getFirstName(), user.getSurname(), user.getEmail(), "Login Successful");
+        String token = jwtService.generateToken(user);
+
+        return new LoginResponse(user.getId(), user.getFirstName(), user.getSurname(), user.getEmail(), "Login Successful", token);
 
     }
 }

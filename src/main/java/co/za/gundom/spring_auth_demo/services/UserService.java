@@ -1,9 +1,6 @@
 package co.za.gundom.spring_auth_demo.services;
 
-import co.za.gundom.spring_auth_demo.dto.auth.LoginRequest;
-import co.za.gundom.spring_auth_demo.dto.auth.LoginResponse;
-import co.za.gundom.spring_auth_demo.dto.auth.RegisterRequest;
-import co.za.gundom.spring_auth_demo.dto.auth.UpdateUserRequest;
+import co.za.gundom.spring_auth_demo.dto.user.UpdateUserRequest;
 import co.za.gundom.spring_auth_demo.models.User;
 import co.za.gundom.spring_auth_demo.repository.UserRepository;
 import lombok.RequiredArgsConstructor;

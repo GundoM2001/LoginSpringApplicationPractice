@@ -1,4 +1,4 @@
-package co.za.gundom.spring_auth_demo.dto.auth;
+package co.za.gundom.spring_auth_demo.dto.user;
 
 import lombok.Data;
 
